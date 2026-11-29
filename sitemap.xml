@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://anojkhadka.github.io/physics/BookReviews.html</loc>
-    <lastmod>2026-08-21T03:46:58.720Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anojkhadka.github.io/hobbies/Hiking.html</loc>
-    <lastmod>2026-08-21T03:46:58.599Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anojkhadka.github.io/computation/DiscreteFourierTransform_DFT.html</loc>
-    <lastmod>2026-08-21T03:46:58.499Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anojkhadka.github.io/about.html</loc>
-    <lastmod>2026-08-21T03:46:58.494Z</lastmod>
-  </url>
-  <url>
     <loc>https://anojkhadka.github.io/cv.html</loc>
-    <lastmod>2026-08-21T03:46:58.500Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anojkhadka.github.io/computation/FourierAnalysis.html</loc>
-    <lastmod>2026-08-21T03:46:58.499Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anojkhadka.github.io/computation/MandelbrotAndChaos.html</loc>
-    <lastmod>2026-08-21T03:46:58.500Z</lastmod>
+    <lastmod>2026-11-29T01:35:55.892Z</lastmod>
   </url>
   <url>
     <loc>https://anojkhadka.github.io/index.html</loc>
-    <lastmod>2026-08-21T03:46:58.716Z</lastmod>
+    <lastmod>2026-11-29T01:35:56.123Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anojkhadka.github.io/hobbies/Hiking.html</loc>
+    <lastmod>2026-11-29T01:35:55.999Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anojkhadka.github.io/computation/MandelbrotAndChaos.html</loc>
+    <lastmod>2026-11-29T01:35:55.891Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anojkhadka.github.io/computation/DiscreteFourierTransform_DFT.html</loc>
+    <lastmod>2026-11-29T01:35:55.891Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anojkhadka.github.io/computation/FourierAnalysis.html</loc>
+    <lastmod>2026-11-29T01:35:55.891Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anojkhadka.github.io/physics/BookReviews.html</loc>
+    <lastmod>2026-11-29T01:35:56.126Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anojkhadka.github.io/about.html</loc>
+    <lastmod>2026-11-29T01:35:55.886Z</lastmod>
   </url>
 </urlset>
