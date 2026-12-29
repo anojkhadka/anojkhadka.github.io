@@ -239,35 +239,27 @@ Mountains as seen from Spruce Knob.
 <script>
 const slides = [
   {
-    image: "spruce1.jpg",
+    image: "images/spruce1.jpg",
     caption: "Rocks pushed during glacial age with spruce trees framed with mountains.."
   },
   {
-    image: "spruce2.jpg",
+    image: "images/spruce2.jpg",
     caption: "Mountains as seen from Spruce Knob."
   },
   {
-    image: "spruce3.jpg",
+    image: "images/spruce3.jpg",
     caption: "Mountains as seen from Spruce Knob."
   },
     {
-    image: "spruce4.jpg",
+    image: "images/spruce4.jpg",
     caption: "Mushroom in the forest by the side of spruce knob lake."
   },
     {
-    image: "spruce5.jpg",
+    image: "images/spruce5.jpg",
     caption: "Spruce Knob lake with forest on the background."
   },
     {
-    image: "spruce6.jpg",
-    caption: "Spruce Knob lake"
-  },
-    {
-    image: "spruce7.jpg",
-    caption: "Spruce Knob lake"
-  },
-    {
-    image: "spruce8.jpg",
+    image: "images/spruce8.jpg",
     caption: "Spruce Knob lake"
   }
 ];
@@ -308,6 +300,18 @@ setInterval(nextSlide, 5000);
 <style>
 .slideshow-container {
   text-align: center;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.slideshow-container img {
+  max-width: 85%;
+  max-height: 500px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
 }
 
 #yosemite-caption {
@@ -327,10 +331,10 @@ Pristine water falls.
 <script>
 (function() {
   const yosemiteSlides = [
-    { image: "yosemite1.jpg", caption: "Waterfalls." },
-    { image: "yosemite2.jpg", caption: "Mystical white clouds hovering over the mountains." },
-    { image: "yosemite3.jpg", caption: "Half Dome peak towering towards the sky." },
-    { image: "yosemite4.jpg", caption: "Cliff with El Capitan in the backdrop." }
+    { image: "images/yosemite1.jpg", caption: "Waterfalls." },
+    { image: "images/yosemite2.jpg", caption: "Mystical white clouds hovering over the mountains." },
+    { image: "images/yosemite3.jpg", caption: "Half Dome peak towering towards the sky." },
+    { image: "images/yosemite4.jpg", caption: "Cliff with El Capitan in the backdrop." }
   ];
 
   let yosemiteCurrent = 0;
