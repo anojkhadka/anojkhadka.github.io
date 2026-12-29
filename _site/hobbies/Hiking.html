@@ -332,55 +332,30 @@ Pristine water falls.
 </div>
 <script>
 (function() {
-
   const yosemiteSlides = [
-    {
-      image: "yosemite1.jpg",
-      caption: "Waterfalls."
-    },
-    {
-      image: "yosemite2.jpg",
-      caption: "Mystical white clouds hovering over the mountains."
-    },
-    {
-      image: "yosemite3.jpg",
-      caption: "Half Dome peak towering towards the sky."
-    },
-    {
-      image: "yosemite4.jpg",
-      caption: "Cliff with El Capitan in the backdrop."
-    }
+    { image: "yosemite1.jpg", caption: "Waterfalls." },
+    { image: "yosemite2.jpg", caption: "Mystical white clouds hovering over the mountains." },
+    { image: "yosemite3.jpg", caption: "Half Dome peak towering towards the sky." },
+    { image: "yosemite4.jpg", caption: "Cliff with El Capitan in the backdrop." }
   ];
 
   let yosemiteCurrent = 0;
 
   function nextYosemiteSlide() {
+    yosemiteCurrent++;
+
+    if (yosemiteCurrent >= yosemiteSlides.length) {
+      yosemiteCurrent = 0;
+    }
 
     const img = document.getElementById("yosemite-slideshow");
     const caption = document.getElementById("yosemite-caption");
 
-    img.style.opacity = "0";
-    caption.style.opacity = "0";
-
-    setTimeout(function() {
-
-      yosemiteCurrent++;
-
-      if (yosemiteCurrent >= yosemiteSlides.length) {
-        yosemiteCurrent = 0;
-      }
-
-      img.src = yosemiteSlides[yosemiteCurrent].image;
-      caption.textContent = yosemiteSlides[yosemiteCurrent].caption;
-
-      img.style.opacity = "1";
-      caption.style.opacity = "1";
-
-    }, 1000);
+    img.src = yosemiteSlides[yosemiteCurrent].image;
+    caption.textContent = yosemiteSlides[yosemiteCurrent].caption;
   }
 
   setInterval(nextYosemiteSlide, 5000);
-
 })();
 </script>
 
