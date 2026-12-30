@@ -22,10 +22,20 @@ p {
 
 /* Main website background */
 body {
-    background-color: #F0F8FF !important;
+    background-color: #FAF7F0 !important;
 }
 
 /* Main content area */
 #quarto-content {
-    background-color: #F0F8FF !important;
+    background-color: #FAF7F0 !important;
+}
+
+/* Center navigation menu */
+.navbar .navbar-collapse {
+    justify-content: center !important;
+}
+
+.navbar-nav {
+    margin-left: auto !important;
+    margin-right: auto !important;
 }
