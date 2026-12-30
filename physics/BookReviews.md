@@ -3,7 +3,7 @@
 
 <div style="text-align: justify;">
 
-<img src="..images/unseencosmos.jpg"
+<img src="../images/unseencosmos.jpg"
      style="float: left;
             width: 250px;
             margin-right: 20px;
@@ -21,12 +21,12 @@ In the end, the author attempts to paint a future picture of what possible disco
 </div>
 
 
-### 2. "What is life?"  - Erwin Schrodinger
+### 2. "What is life?" - Erwin Schrödinger
 
 
 <div style="text-align: justify;">
 
-<img src="..images/whatislife.jpg"
+<img src="../images/whatislife.jpg"
      style="float: left;
             width: 250px;
             margin-right: 20px;
