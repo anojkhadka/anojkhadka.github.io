@@ -1,5 +1,5 @@
 	 	
-### 1. "Unseen Cosmos"  - Sir Francis Graham Smith
+### <font color="green"> 1. "Unseen Cosmos"  - Sir Francis Graham Smith </font>
 
 <div style="text-align: justify;">
 
@@ -21,7 +21,7 @@ In the end, the author attempts to paint a future picture of what possible disco
 </div>
 
 
-### 2. "What is life?" - Erwin Schrödinger
+### <font color="green"> 2. "What is life?" - Erwin Schrödinger </font>
 
 
 <div style="text-align: justify;">
