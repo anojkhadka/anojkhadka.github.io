@@ -35,7 +35,7 @@ body {
     justify-content: center !important;
 }
 
-.navbar-nav {
+.navbar .navbar-nav {
     margin-left: auto !important;
     margin-right: auto !important;
 }
