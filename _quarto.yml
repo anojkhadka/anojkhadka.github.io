@@ -28,7 +28,6 @@ website:
         menu:
           - text: "Hiking"
             href: hobbies/Hiking.html
-    center: "Thank you for visiting."
   cookie-consent: true
 
 format:
