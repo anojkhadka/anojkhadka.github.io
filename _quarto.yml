@@ -23,7 +23,7 @@ website:
             href: computation/MandelbrotAndChaos.html
       - text: Physics
         menu:
-          - text: "Book Reviews"
+          - text: "For the love of books"
             href: physics/BookReviews.md
       - text: Philosophy
       - text: Hobbies
