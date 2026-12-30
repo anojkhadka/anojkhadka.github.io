@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://anojkhadka.github.io/hobbies/Hiking.html</loc>
-    <lastmod>2026-12-29T22:51:51.793Z</lastmod>
+    <loc>https://anojkhadka.github.io/index.html</loc>
+    <lastmod>2026-12-30T00:33:41.571Z</lastmod>
   </url>
   <url>
     <loc>https://anojkhadka.github.io/physics/BookReviews.html</loc>
-    <lastmod>2026-12-29T22:51:51.928Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anojkhadka.github.io/cv.html</loc>
-    <lastmod>2026-12-29T22:51:51.687Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anojkhadka.github.io/computation/DiscreteFourierTransform_DFT.html</loc>
-    <lastmod>2026-12-29T22:51:51.686Z</lastmod>
+    <lastmod>2026-12-30T00:33:41.575Z</lastmod>
   </url>
   <url>
     <loc>https://anojkhadka.github.io/computation/FourierAnalysis.html</loc>
-    <lastmod>2026-12-29T22:51:51.686Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anojkhadka.github.io/computation/MandelbrotAndChaos.html</loc>
-    <lastmod>2026-12-29T22:51:51.687Z</lastmod>
+    <lastmod>2026-12-30T00:33:41.341Z</lastmod>
   </url>
   <url>
     <loc>https://anojkhadka.github.io/about.html</loc>
-    <lastmod>2026-12-29T22:51:51.681Z</lastmod>
+    <lastmod>2026-12-30T00:33:41.336Z</lastmod>
   </url>
   <url>
-    <loc>https://anojkhadka.github.io/index.html</loc>
-    <lastmod>2026-12-29T22:51:51.926Z</lastmod>
+    <loc>https://anojkhadka.github.io/hobbies/Hiking.html</loc>
+    <lastmod>2026-12-30T00:33:41.441Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anojkhadka.github.io/computation/MandelbrotAndChaos.html</loc>
+    <lastmod>2026-12-30T00:33:41.341Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anojkhadka.github.io/computation/DiscreteFourierTransform_DFT.html</loc>
+    <lastmod>2026-12-30T00:33:41.341Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anojkhadka.github.io/cv.html</loc>
+    <lastmod>2026-12-30T00:33:41.342Z</lastmod>
   </url>
 </urlset>
