@@ -2,3 +2,20 @@
 p {
     text-align: justify;
 }
+
+
+/* Navigation bar background */
+.navbar {
+    background-color: #C71585 !important;
+}
+
+/* Navigation bar text */
+.navbar .navbar-brand,
+.navbar .nav-link {
+    color: white !important;
+}
+
+/* Navigation bar hover effect */
+.navbar .nav-link:hover {
+    color: #F4D35E !important;
+}
