@@ -19,3 +19,13 @@ p {
 .navbar .nav-link:hover {
     color: #F4D35E !important;
 }
+
+/* Main website background */
+body {
+    background-color: #F0F8FF !important;
+}
+
+/* Main content area */
+#quarto-content {
+    background-color: #F0F8FF !important;
+}
