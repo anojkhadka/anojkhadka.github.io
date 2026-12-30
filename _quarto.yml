@@ -9,9 +9,7 @@ website:
         text: Home 
       - href: about.qmd
         text: About
-      - text: CV
-        href: cv.qmd
-  
+
       - text: Computation
         menu:
           - text: "Fourier Analysis"
